@@ -1,13 +1,13 @@
 {
   "site": {
-    "name": "Minimal Starter",
-    "tagline": "Your Creative Canvas",
-    "description": "A clean, minimal starter template providing the perfect foundation for your next project. Built with modern tools and ready for your creativity.",
+    "name": "Portfolio",
+    "tagline": "Creative Developer & Designer",
+    "description": "Professional portfolio showcasing innovative projects, technical expertise, and creative solutions in web development and design.",
     "ogImage": "/og-image.png",
     "twitterHandle": "",
     "contact": {
-      "email": "contact@example.com",
-      "company": "Your Company",
+      "email": "hello@portfolio.com",
+      "company": "",
       "address": ""
     },
     "legal": {
